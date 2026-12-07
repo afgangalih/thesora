@@ -1,0 +1,34 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../js/**/*.tsx';
+@source '../js/**/*.ts';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+    --color-tf-bg: #F7F8FC;
+    --color-tf-surface: #FFFFFF;
+    --color-tf-border: #ECEEF6;
+    --color-tf-primary: #6C6CE5;
+    --color-tf-primary-hover: #5B5BD6;
+    --color-tf-tint: #EFEFFD;
+    --color-tf-tint-alt: #ECEEFE;
+    --color-tf-navy: #191834;
+    --color-tf-body: #1E293B;
+    --color-tf-muted: #6E7287;
+    --color-tf-subtle: #8E92A4;
+    --color-tf-acc: #5BB996;
+    --color-tf-acc-bg: #ECFDF5;
+    --color-tf-rev: #D97706;
+    --color-tf-rev-bg: #FEF3C7;
+    --color-tf-urgent: #E05263;
+    --color-tf-urgent-bg: #FFE4E6;
+}
+
+:root {
+    color-scheme: light;
+    background-color: #F7F8FC;
+    color: #191834;
+}
